@@ -22,4 +22,4 @@ I build, harden, and automate security across cloud infrastructure, Linux server
 
 ### Connect
 - **Portfolio:** [sanketpokharel.com.np](https://sanketpokharel.com.np)
-- **Email:** [Add your professional email here]
+- **Email:** [sanketpokhrel07@gmail.com]
