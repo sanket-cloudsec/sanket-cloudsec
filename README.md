@@ -1,25 +1,14 @@
 ### Hi, I'm Sanket Pokharel — Cloud Security & DevSecOps Engineer
 
-I build, harden, and automate security across cloud infrastructure, Linux servers, and containerized CI/CD pipelines.
+I build zero-trust cloud infrastructure, hardened container/Kubernetes workloads, and automated shift-left CI/CD security gates.
 
-- **Current Focus:** AWS IAM Hardening, Docker/Kubernetes Security, and Automated Vulnerability Scanning (Trivy / GitHub Actions)
-- **Education:** BSc (Hons) Ethical Hacking & Cybersecurity — Softwarica College (Coventry University)
-- **Location:** Kathmandu, Nepal (Open to Global Remote & International Opportunities)
+- **Cloud & IaC Security:** AWS (VPC, IAM, KMS, CloudTrail), Terraform, Checkov (CIS AWS Benchmarks)
+- **Container & K8s Hardening:** Docker (Non-Root / Read-Only RootFS), Kubernetes Pod Security Standards (`Restricted`), NetworkPolicies
+- **Supply-Chain Security:** Trivy CVE Gates, Anchore Syft (CycloneDX SBOM), Sigstore Cosign (Keyless OIDC / Rekor)
 
----
-
-### Core Security Stack
-- **Cloud & Infrastructure:** AWS (IAM, EC2, VPC, S3), Linux Hardening (UFW, Fail2Ban, SSH), Nginx
-- **DevSecOps & Containers:** Docker, Docker Compose, GitHub Actions CI/CD, Trivy
-- **Offensive & AppSec:** Burp Suite, OWASP Top 10, Nmap, Python, Bash
-
----
-
-### Featured Security Projects
-- **[cloud-sec-portfolio](https://github.com/sanket-cloudsec/cloud-sec-portfolio)** — Hardened AWS EC2 & Docker deployment with automated CI/CD Trivy vulnerability gating.
-
----
-
-### Connect
-- **Portfolio:** [sanketpokharel.com.np](https://sanketpokharel.com.np)
-- **Email:** [sanketpokhrel07@gmail.com]
+#### Featured Proof-of-Work Repositories
+| Project | Core Security Engineering | Verification Gate |
+| :--- | :--- | :--- |
+| **[k8s-supply-chain-hardening](https://github.com/sanket-cloudsec/k8s-supply-chain-hardening)** | K8s `Restricted` PSS, Default-Deny NetworkPolicy, CycloneDX SBOM & Keyless Cosign OIDC Signing | Checkov K8s + Sigstore `Verified OK` |
+| **[aws-iam-vpc-hardening](https://github.com/sanket-cloudsec/aws-iam-vpc-hardening)** | Segmented AWS VPC, Chained SGs, IAM Escalation Guardrails & CMK-Encrypted Flow Logs | Checkov Terraform (`49/49` Passing) |
+| **[cloud-sec-portfolio](https://github.com/sanket-cloudsec/cloud-sec-portfolio)** | Hardened Ubuntu EC2 Host & Non-Root Alpine Nginx Container (`UID 101`) | Trivy CI/CD Gate (`27 → 0` CVEs) |
